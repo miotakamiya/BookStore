@@ -95,3 +95,4 @@ E:\LapTrinhWeb\BookStore\obj\Debug\net10.0\refint\BookStore.dll
 E:\LapTrinhWeb\BookStore\obj\Debug\net10.0\BookStore.pdb
 E:\LapTrinhWeb\BookStore\obj\Debug\net10.0\BookStore.genruntimeconfig.cache
 E:\LapTrinhWeb\BookStore\obj\Debug\net10.0\ref\BookStore.dll
+E:\LapTrinhWeb\BookStore\obj\Debug\net10.0\BookStore.sourcelink.json

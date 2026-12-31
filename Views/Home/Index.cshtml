@@ -1,8 +1,29 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+  ViewData["Title"] = "Trang chủ";
+  var books = new (string Title, string Author, int Price)[]
+  {
+    ("Lập trình C# căn bản", "Nguyễn An", 120000),
+    ("ASP.NET Core MVC", "Trần Bình", 150000),
+    ("SQL Server thực hành", "Lê Chi", 135000),
+    ("Thiết kế web", "Phạm Dũng", 99000)
+  };
 }
-
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="py-4">
+  <h1 class="fw-bold">@ViewData["Message"]</h1>
+  <p class="text-muted">Ứng dụng ASP.NET Core MVC đầu tiên trên .NET 10</p>
+  <a class="btn btn-warning text-white fw-bold" href="#">Khám phá sách</a>
+</div>
+<div class="row g-4">
+  @foreach (var b in books)
+  {
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">@b.Title</h5>
+          <p class="card-text text-muted">@b.Author</p>
+          <p class="fw-bold">@b.Price.ToString("N0") đ</p>
+        </div>
+      </div>
+    </div>
+  }
 </div>
