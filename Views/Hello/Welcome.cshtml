@@ -1,0 +1,13 @@
+@{
+  ViewData["Title"] = "Xin chào";
+  var count = (int)ViewData["Count"]!;
+}
+<h1 class="fw-bold">Chào @ViewData["Name"]!</h1>
+<ul class="list-group mt-3" style="max-width:640px">
+  @for (int i = 1; i <= count; i++)
+  {
+    <li class="list-group-item">
+      Lần @i: Chào mừng <b>@ViewData["Name"]</b> đến với BookStore
+    </li>
+  }
+</ul>
