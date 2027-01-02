@@ -1,0 +1,22 @@
+@{
+    var hobbies = ViewData["Hobbies"] as List<string> ?? new();
+}
+
+<div class="card shadow-sm mt-4">
+    <div class="card-body d-flex gap-4">
+        <img src="~/images/avatar.png" alt="Ảnh đại diện" class="rounded-circle" width="150" height="150">
+        <div>
+            <h2>@ViewData["FullName"]</h2>
+            <p class="text-muted">Lớp @ViewData["Class"] - Mã SV @ViewData["StudentId"]</p>
+
+            <h5>Sở thích</h5>
+            @foreach (var h in hobbies)
+            {
+                <span class="badge rounded-pill text-bg-success me-2">@h</span>
+            }
+
+            <h5 class="mt-3">Mục tiêu học phần</h5>
+            <p>@ViewData["Goal"]</p>
+        </div>
+    </div>
+</div>

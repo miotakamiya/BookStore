@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "E:\\LapTrinhWeb\\BookStore\\BookStore.csproj": {}
+    "D:\\HocTap\\LTW\\BookStore\\BookStore.csproj": {}
   },
   "projects": {
-    "E:\\LapTrinhWeb\\BookStore\\BookStore.csproj": {
+    "D:\\HocTap\\LTW\\BookStore\\BookStore.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\LapTrinhWeb\\BookStore\\BookStore.csproj",
+        "projectUniqueName": "D:\\HocTap\\LTW\\BookStore\\BookStore.csproj",
         "projectName": "BookStore",
-        "projectPath": "E:\\LapTrinhWeb\\BookStore\\BookStore.csproj",
-        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "E:\\LapTrinhWeb\\BookStore\\obj\\",
+        "projectPath": "D:\\HocTap\\LTW\\BookStore\\BookStore.csproj",
+        "packagesPath": "C:\\Users\\pdp17\\.nuget\\packages\\",
+        "outputPath": "D:\\HocTap\\LTW\\BookStore\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\pdp17\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
